@@ -4,4 +4,8 @@ Open this folder as the project root in Codex. Start a new chat and type **Start
 
 The interview takes about five minutes. It draws on the Karpathy, Anthropic Academy and IBM Technology notes in `knowledge/`. The project instructions are in `AGENTS.md` and the procedure is in `.agents/skills/interview/SKILL.md`.
 
-Save the full chat, including feedback, as project_interview.pdf in the sibling transcripts folder. Replace the placeholder before submitting.
+## Topic rotation
+
+Python 3 selects one section before each question. The 34 sections cover all 24 IBM topics, six Anthropic sections and four Karpathy sections. The two prompts per section are starting points for the interviewer. The local file `.interview-progress.json` records only topic indices and is excluded from Git. Delete it to start a fresh cycle.
+
+Save the complete interview and feedback as a PDF for your records.
